@@ -12,7 +12,7 @@ https://atlas.mindmup.com/2022/09/4c86d500351a11edbb9f07cce31b96ec/hydro_pi_nics
 1. Yellow - This is a moderate level task. Running into issues can be common, but the task(s) seem relatively achievable.
 1. Red - This task will be the most difficult. Issues are no doubt going to pop up, but the task is still worth attempting.
 
-### Notes in Mind Map
+### Mind Map Outline
 **Setting up the Environment based on previous guides**
 
 Barring any extreme problems, the initial setup of the environment should be relatively easy.
