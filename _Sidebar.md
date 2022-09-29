@@ -7,7 +7,9 @@
 
 <details>
   <summary>Documentation</summary>
-*  [Documentation Hub](https://github.com/mirpag/CCC-410ITS-05/wiki/Documentation-Hub)
+
+*   [Documentation Hub](https://github.com/mirpag/CCC-410ITS-05/wiki/Documentation-Hub)
+
 </details>
 
 <details>
