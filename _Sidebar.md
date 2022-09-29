@@ -1,13 +1,13 @@
 <details>
   <summary>Home</summary>
 
-    *   [CCC-410ITS-05 Wiki Home](https://github.com/mirpag/CCC-410ITS-05/wiki)
+*   [CCC-410ITS-05 Wiki Home](https://github.com/mirpag/CCC-410ITS-05/wiki)
 
 </details>
 
 <details>
   <summary>Documentation</summary>
-  Documentation Hub
+*  [Documentation Hub](https://github.com/mirpag/CCC-410ITS-05/wiki/Documentation-Hub)
 </details>
 
 <details>
