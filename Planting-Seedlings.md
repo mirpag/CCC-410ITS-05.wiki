@@ -19,3 +19,5 @@ Finally, additional water was added to the tray to cover the bottom of each piec
 <p align="center">
 <img width="575" alt="image" src="https://user-images.githubusercontent.com/70721251/193089221-f69ec3fc-e1cd-47c6-91f7-ae7e7f43d5d7.png">
 </p>
+
+Seeds were sowed on September 25th. The water level will be monitored, and the seeds should germinate in about a week
