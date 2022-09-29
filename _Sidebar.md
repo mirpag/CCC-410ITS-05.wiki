@@ -1,0 +1,22 @@
+<details>
+  <summary>Home</summary>
+
+    *   [CCC-410ITS-05 Wiki Home](https://github.com/mirpag/CCC-410ITS-05/wiki)
+
+</details>
+
+<details>
+  <summary>Documentation</summary>
+  Documentation Hub
+</details>
+
+<details>
+  <summary>Resources</summary>
+
+*   [Topic Ideas](https://github.com/mirpag/CCC-410ITS-05/wiki/Topic-Ideas)
+
+*   [Topic Decomposition/Mind Map](https://github.com/mirpag/CCC-410ITS-05/wiki/Topic-Decomposition-Hydro-Pi-nics)
+
+*   [References](https://github.com/mirpag/CCC-410ITS-05/wiki/References)
+
+</details>
