@@ -7,3 +7,9 @@
 1. Research & sketch designs for vertical gardens to save space and optimize harvest.
 1. Research pH and EC levels for hydroponically grown vegetables.
 1. Reference Connor & Sam's capstone project throughout the year. Link directly to the pages referenced.
+
+### Pages Added This Sprint
+[Hydro Pi-nics](https://github.com/mirpag/CCC-410ITS-05/wiki/Hydro-Pi-nics)
+[Documentation Hub](https://github.com/mirpag/CCC-410ITS-05/wiki/Documentation-Hub)
+[Planting Seedlings](https://github.com/mirpag/CCC-410ITS-05/wiki/Planting-Seedlings)
+[Vertical Garden Designs](https://github.com/mirpag/CCC-410ITS-05/wiki/Vertical-Designs)
