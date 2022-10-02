@@ -9,7 +9,7 @@
 1. Reference Connor & Sam's capstone project throughout the year. Link directly to the pages referenced.
 
 ### Pages Added This Sprint
-[Hydro Pi-nics](https://github.com/mirpag/CCC-410ITS-05/wiki/Hydro-Pi-nics)
-[Documentation Hub](https://github.com/mirpag/CCC-410ITS-05/wiki/Documentation-Hub)
-[Planting Seedlings](https://github.com/mirpag/CCC-410ITS-05/wiki/Planting-Seedlings)
-[Vertical Garden Designs](https://github.com/mirpag/CCC-410ITS-05/wiki/Vertical-Designs)
+1. [Hydro Pi-nics](https://github.com/mirpag/CCC-410ITS-05/wiki/Hydro-Pi-nics)
+1. [Documentation Hub](https://github.com/mirpag/CCC-410ITS-05/wiki/Documentation-Hub)
+1. [Planting Seedlings](https://github.com/mirpag/CCC-410ITS-05/wiki/Planting-Seedlings)
+1. [Vertical Garden Designs](https://github.com/mirpag/CCC-410ITS-05/wiki/Vertical-Designs)
