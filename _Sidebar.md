@@ -6,6 +6,13 @@
 </details>
 
 <details>
+  <summary>Sprints</summary>
+
+*   [Sprint 1](https://github.com/mirpag/CCC-410ITS-05/wiki/Sprint-1)
+
+</details>
+
+<details>
   <summary>Documentation</summary>
 
 *   [Documentation Hub](https://github.com/mirpag/CCC-410ITS-05/wiki/Documentation-Hub)
