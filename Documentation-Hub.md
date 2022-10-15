@@ -1,3 +1,6 @@
+# Original Capstone Project
+> The original Hydro Pi-ncs project was created by Sam Johnson and Connor Merchant. The github wiki can be found at this link: https://github.com/ArtTHEbard/Hydro-Pi-nics
+
 ## Hydroponics Basics
 [Hydroponics Intro](https://github.com/mirpag/CCC-410ITS-05/wiki/Hydroponics-Intro)
 
@@ -5,17 +8,10 @@
 
 [Plants](https://github.com/mirpag/CCC-410ITS-05/wiki/Plants)
 
-
-
 ## Growing Environment
 [Planting Seedlings](https://github.com/mirpag/CCC-410ITS-05/wiki/Planting-Seedlings)
 
 [Vertical Garden Designs](https://github.com/mirpag/CCC-410ITS-05/wiki/Vertical-Designs)
-
-## Hydroponics
-Plants
-
-PH and EC Levels
 
 ## Sensors
 
