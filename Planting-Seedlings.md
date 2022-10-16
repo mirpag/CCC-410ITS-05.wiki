@@ -21,3 +21,9 @@ Finally, additional water was added to the tray to cover the bottom of each piec
 </p>
 
 Seeds were sowed on September 25th. The water level will be monitored, and the seeds should germinate in about a week
+
+The following picture is the growth as of October 16th. 
+
+<p align="center">
+<img width="575" alt="image" src="https://user-images.githubusercontent.com/70721251/196050296-863936c4-4f2d-401b-bd97-99b728b03309.png">
+</p>
