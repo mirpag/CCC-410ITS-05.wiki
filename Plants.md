@@ -79,4 +79,6 @@ https://dengarden.com/gardening/indoor-hydroponic-garden
 
 https://whyfarmit.com/hydroponic-ph-and-ec/#:~:text=Ideal%20pH%20and%20EC%20Levels,EC%20of%201.2%20to%202.0
 
+https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html
+
 https://www.her86m2.com/green-living/best-ph-and-ec-values-for-your-hydroponic-nutrient-solution
