@@ -10,6 +10,7 @@
 
 *   [Sprint 1](https://github.com/mirpag/CCC-410ITS-05/wiki/Sprint-1)
 *   [Design Project 1](https://github.com/mirpag/CCC-410ITS-05/wiki/Design-Project-1)
+*   [Design Project 2](https://github.com/mirpag/CCC-410ITS-05/wiki/Design-Project-2)
 
 </details>
 
