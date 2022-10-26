@@ -1,5 +1,7 @@
 # Design Project 2
 
+**Due 11/13/2022**
+
 * [Milestones](https://github.com/mirpag/CCC-410ITS-05/milestone/15)
 
 * [Project Board](https://github.com/users/mirpag/projects/2/views/2)
