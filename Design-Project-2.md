@@ -7,3 +7,5 @@
 * [Project Board](https://github.com/users/mirpag/projects/2/views/2)
 
 * [Concerns & Implications 1](https://github.com/mirpag/CCC-410ITS-05/wiki/Concerns-and-Implications-1)
+
+* [Design Project 2 Meeting](https://github.com/mirpag/CCC-410ITS-05/wiki/DP2-Meeting)
