@@ -10,4 +10,4 @@
 
 * [Design Project 2 Meeting](https://github.com/mirpag/CCC-410ITS-05/wiki/DP2-Meeting)
 
-* [Concerns & Implications 2](https://github.com/users/mirpag/CCC-410ITS-05/wiki/Concerns-and-Implications-2)
+* [Concerns & Implications 2](https://github.com/mirpag/CCC-410ITS-05/wiki/Concerns-and-Implications-2)
