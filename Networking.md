@@ -1,6 +1,6 @@
 # Networking 
 
-When setting up the system, the networking components were all set up from the previous year. It was merely just a matter of hooking everything up properly and ensuring that things were set up. 
+> When setting up the system, the networking components were all set up from the previous year. It was merely just a matter of hooking everything up properly and ensuring that things were set up. 
 
 The guides that were followed were created by Sam Johnson and Connor Merchant. They can be found at the following links:
 
