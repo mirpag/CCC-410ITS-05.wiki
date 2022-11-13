@@ -1,5 +1,7 @@
 # Sensors & Setup
 
+[Sensor Website](https://artthebard.github.io/Hydro-Pi-nics/)
+
 > The following guides created by Connor Merchant and Sam Johnson were used to guide the sensor setup. Nothing had to be modified so far. Once pi-hub was connected to the Hydro wifi, the sensors started working right away. 
 
 * [ThingSpeak](https://github.com/ArtTHEbard/Hydro-Pi-nics/wiki/ThingSpeak)
