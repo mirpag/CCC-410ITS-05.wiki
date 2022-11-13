@@ -14,5 +14,7 @@
 [Vertical Garden Designs](https://github.com/mirpag/CCC-410ITS-05/wiki/Vertical-Designs)
 
 ## Sensors
+[Sensors](https://github.com/mirpag/CCC-410ITS-05/wiki/Sensors)
 
 ## Network Environment
+[Networking](https://github.com/mirpag/CCC-410ITS-05/wiki/Networking)
