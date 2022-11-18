@@ -14,7 +14,7 @@
 
 **Due 11/20/2022**
 
-* [Abstract, Problem, and Purpose](https://github.com/mirpag/CCC-410-05/wiki/Abstract-Problem-and-Purpose)
+* [Abstract, Problem, and Purpose](https://github.com/mirpag/CCC-410ITS-05/wiki/Abstract-Problem-and-Purpose)
 
 ## Documentation Hub Added Pages
 * [Networking (Hardware & Software)](https://github.com/mirpag/CCC-410ITS-05/wiki/Networking)
