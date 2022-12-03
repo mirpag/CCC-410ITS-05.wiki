@@ -18,3 +18,6 @@
 
 ## Network Environment
 [Networking](https://github.com/mirpag/CCC-410ITS-05/wiki/Networking)
+
+## Dependencies 
+[Dependencies](https://github.com/mirpag/CCC-410ITS-05/wiki/Dependencies)
