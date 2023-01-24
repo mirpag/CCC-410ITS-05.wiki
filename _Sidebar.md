@@ -6,11 +6,18 @@
 </details>
 
 <details>
-  <summary>Sprints</summary>
+  <summary>Fall Sprints</summary>
 
 *   [Sprint 1](https://github.com/mirpag/CCC-410ITS-05/wiki/Sprint-1)
 *   [Design Project 1](https://github.com/mirpag/CCC-410ITS-05/wiki/Design-Project-1)
 *   [Design Project 2](https://github.com/mirpag/CCC-410ITS-05/wiki/Design-Project-2)
+
+</details>
+
+<details>
+  <summary>Spring Sprints</summary>
+
+*   [Sprint 1](https://github.com/mirpag/CCC-410ITS-05/wiki/Spring-Sprint-1)
 
 </details>
 
