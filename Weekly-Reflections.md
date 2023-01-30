@@ -1,7 +1,7 @@
 # Spring Weekly Reflections
 
 ### Week One:
-**Summary:**This week focused on prep for the system. Rockwool was soaked and put in the planting tray, and seeds were planted. The tray got a water and liquid fertilizer mixture to get growth started fairly quickly. The PVC for the bottom layer of the system was cleaned and sealed properly. Items for this semester were purchased. 
+**Summary:** This week focused on prep for the system. Rockwool was soaked and put in the planting tray, and seeds were planted. The tray got a water and liquid fertilizer mixture to get growth started fairly quickly. The PVC for the bottom layer of the system was cleaned and sealed properly. Items for this semester were purchased. 
 
 **Issues:** The spade bit purchased to drill holes into the PVC was not for the right material. 
 
