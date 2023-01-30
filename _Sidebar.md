@@ -18,6 +18,7 @@
   <summary>Spring Sprints</summary>
 
 *   [Sprint 1](https://github.com/mirpag/CCC-410ITS-05/wiki/Spring-Sprint-1)
+*   [Weekly Reflections](https://github.com/mirpag/CCC-410ITS-05/wiki/Weekly-Reflections)
 
 </details>
 
