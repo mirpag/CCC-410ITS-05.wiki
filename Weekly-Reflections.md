@@ -17,3 +17,12 @@
 **Skills acquired/lessons learned:** I learned how to use a hole saw. I also learned that holes made previously with a spade bit will be difficult for the hole saw to catch on. WD-40 is great for loosening stuck on bolts/nuts.
 
 **Thoughts/ideas:** Maybe I should put the second layer together earlier than I was planning to give myself more space? I should also try to get the IOT plugs working. 
+
+### Week Three:
+**Summary:** This week focused on building up the seedling area, attempting to build up on the main system, rigging another light, messing with IOT plugs, and researching droppers.
+
+**Issues:** The PVC I purchased a previous week was too wide in diameter by 1/4 inch. Luckily, the seedling starter area is made with 1 inch PVC, so a second layer was made so I can start sowing more bok choy or lettuce seeds. Also, one of my lettuce seed packs disappeared? 
+
+**Skills acquired/lessons learned:** Measure the right PVC pipe before going out and purchasing it. 
+
+**Thoughts/ideas:** Buy 3/4 inch PVC pipe! Take a trip to the local plant store by the Miller center and get more rockwool and a tray.
