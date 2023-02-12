@@ -13,6 +13,10 @@
 
 [Vertical Garden Designs](https://github.com/mirpag/CCC-410ITS-05/wiki/Vertical-Designs)
 
+[Seedling Starter Area](https://github.com/mirpag/CCC-410ITS-05/wiki/Seedling-Area)
+
+[System Upgrades](https://github.com/mirpag/CCC-410ITS-05/wiki/System-Upgrades)
+
 ## Sensors
 [Sensors](https://github.com/mirpag/CCC-410ITS-05/wiki/Sensors)
 
