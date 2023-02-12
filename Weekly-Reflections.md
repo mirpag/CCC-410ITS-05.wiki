@@ -26,3 +26,12 @@
 **Skills acquired/lessons learned:** Measure the right PVC pipe before going out and purchasing it. 
 
 **Thoughts/ideas:** Buy 3/4 inch PVC pipe! Take a trip to the local plant store by the Miller center and get more rockwool and a tray.
+
+### Week Four:
+**Summary:** This week more PVC, a PVC cutter, and another tray was purchased. New rockwool was cut down for the tray and lettuce seeds were sown. I put together the second layer of the system and started building up to support the second layer of the system. The light was rigged again with the system modifications, and the bok choy seedlings were transferred to cages and are nearly ready to put into the system. 
+
+**Issues:** I didn't allocate as much time as I wanted to this week to my capstone project. Ideally, I would have had the bok choy in the system and running, but I did not. But, I don't believe I'm behind at all because of it. The bok choy can be in the system next week ideally after the tarp is put out.
+
+**Skills acquired/lessons learned:** N/A
+
+**Thoughts/ideas:** Look at plan for next sprint and modify if needed. I believe some things are done already.
