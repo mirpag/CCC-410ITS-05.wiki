@@ -45,3 +45,12 @@
 |    | Pi Pinout Info                                                                                                                                                                                                                                                                                                                                         |
 | 14 | https://iotdesignpro.com/projects/how-to-send-data-to-thingspeak-cloud-using-raspberry-pi                                                                                                                                                                                                                                                              |
 |    | Thingspeak rpi guide                                                                                                                                                                                                                                                                                                                                   |
+
+Sprint Sprint 1 - Additional References
+1. https://forum.arduino.cc/t/automated-fluid-dropper/21190/5
+1. https://forum.arduino.cc/t/dispensing-liquids/12145/6
+1. https://forum.arduino.cc/t/how-can-i-use-a-water-level-sensor-to-turn-on-and-off-a-dc-motor/934203/7
+1. https://www.medicaldesignbriefs.com/component/content/article/mdb/tech-briefs/21309
+1. https://www.instructables.com/Control-peristaltic-pump-with-TA7291P-and-an-Ardui/
+1. https://www.adafruit.com/product/1150
+1. https://www.youtube.com/watch?v=LUbhPKBL_IU
