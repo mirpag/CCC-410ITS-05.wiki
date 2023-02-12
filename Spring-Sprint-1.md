@@ -24,3 +24,11 @@ The purpose of this sprint is to make some general quality of life improvements 
 
 ## Discrete Tasks:
 Tasks can be found on the Project Management board and Kanban here: https://github.com/users/mirpag/projects/3/views/2
+
+## Added Pages:
+1. https://github.com/mirpag/CCC-410ITS-05/wiki/Seedling-Area
+1. https://github.com/mirpag/CCC-410ITS-05/wiki/System-Upgrades
+1. https://github.com/mirpag/CCC-410ITS-05/wiki/Droppers
+
+## Updates:
+1. https://github.com/mirpag/CCC-410ITS-05/wiki/References
