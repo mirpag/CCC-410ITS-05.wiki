@@ -9,7 +9,6 @@
   <summary>Fall Sprints</summary>
 
 *   [Sprint 1](https://github.com/mirpag/CCC-410ITS-05/wiki/Sprint-1)
-*   [Sprint 2](https://github.com/mirpag/CCC-410ITS-05/wiki/Sprint-2)
 *   [Design Project 1](https://github.com/mirpag/CCC-410ITS-05/wiki/Design-Project-1)
 *   [Design Project 2](https://github.com/mirpag/CCC-410ITS-05/wiki/Design-Project-2)
 
@@ -19,6 +18,7 @@
   <summary>Spring Sprints</summary>
 
 *   [Sprint 1](https://github.com/mirpag/CCC-410ITS-05/wiki/Spring-Sprint-1)
+*   [Sprint 2](https://github.com/mirpag/CCC-410ITS-05/wiki/Spring-Sprint-2)
 *   [Weekly Reflections](https://github.com/mirpag/CCC-410ITS-05/wiki/Weekly-Reflections)
 
 </details>
