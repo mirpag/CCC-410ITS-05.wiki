@@ -35,3 +35,12 @@
 **Skills acquired/lessons learned:** N/A
 
 **Thoughts/ideas:** Look at plan for next sprint and modify if needed. I believe some things are done already.
+
+### Week Five:
+**Summary:** This week, the bok choy was transfered to the system, and the system pumps and lights were turned back on. The ph and EC levels were adjusted.
+
+**Issues:** This week has been a bit much with homework, so I didn't get to allocate as much time as I wanted to working on my project. Still need to fill out the revolving fund form. 
+
+**Skills acquired/lessons learned:** N/A
+
+**Thoughts/ideas:** Still need to fill out the revolving fund form. 
