@@ -44,3 +44,12 @@
 **Skills acquired/lessons learned:** N/A
 
 **Thoughts/ideas:** Still need to fill out the revolving fund form. 
+
+### Week Six:
+**Summary:** Modifications have been made to the top layer of the system to allow for drainage and to pump the water up
+
+**Issues:** Unfortunately this week has been more busy than I would prefer, but I hope to get back on track next week. 
+
+**Skills acquired/lessons learned:** N/A
+
+**Thoughts/ideas:** Still need to fill out the revolving fund form. 
