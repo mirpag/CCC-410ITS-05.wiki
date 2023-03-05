@@ -22,3 +22,6 @@ The purpose of this sprint is to start the first cycle in the system and begin u
 
 ## Discrete Tasks:
 Tasks can be found on the Project Management board and Kanban here: https://github.com/users/mirpag/projects/3/views/2
+
+## Updates
+https://github.com/mirpag/CCC-410ITS-05/wiki/System-Upgrades
