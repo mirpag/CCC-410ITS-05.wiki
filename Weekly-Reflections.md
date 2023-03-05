@@ -53,3 +53,12 @@
 **Skills acquired/lessons learned:** N/A
 
 **Thoughts/ideas:** Still need to fill out the revolving fund form. 
+
+### Week Seven:
+**Summary:** Green Revolving Fund form was filled out. Lettuce seedlings were put into the system.
+
+**Issues:** The second layer of the system isn't getting the level of water it should.
+
+**Skills acquired/lessons learned:** N/A
+
+**Thoughts/ideas:** I'm wondering if I should get another pump to move water up to the second layer or if I just need a stronger pump overall. Might try my second pump this upcoming week to see if it works. If not, it might be worth looking into purchasing another pump.
