@@ -57,7 +57,7 @@
 ### Week Seven:
 **Summary:** Green Revolving Fund form was filled out. Lettuce seedlings were put into the system.
 
-**Issues:** The second layer of the system isn't getting the level of water it should.
+**Issues:** The second layer of the system isn't getting the level of water it should. Many lettuce seedlings died in the transfer from the seeding area to the system. Bok choy is not ready to harvest this sprint. 
 
 **Skills acquired/lessons learned:** N/A
 
