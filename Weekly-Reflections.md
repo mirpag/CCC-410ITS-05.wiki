@@ -62,3 +62,12 @@
 **Skills acquired/lessons learned:** N/A
 
 **Thoughts/ideas:** I'm wondering if I should get another pump to move water up to the second layer or if I just need a stronger pump overall. Might try my second pump this upcoming week to see if it works. If not, it might be worth looking into purchasing another pump.
+
+### Week Nine:
+**Summary:** More seeds sown, but not in the system yet due to threat activity. The tarp under the system helped a ton, and the massive puddle was cleared. A bucket is temporarily under the leaky area. Presentation during ITScon highlighting the system's APT. The APT has been identified. The threat, known as Soot, is an 8 month old cat known for causing mischief and is wanted for many plant fatalities. The threat is still at large and has not been apprehended due to her extremely cute behavior. 
+
+**Issues:** Unsure as to whether I have gotten the funding or not. Plant massacre. Threat still at large. System leak. 
+
+**Skills acquired/lessons learned:** The threat is evolving, and I have not done enough to secure the system.
+
+**Thoughts/ideas:** _Same as previous week's reflection._ I'm wondering if I should get another pump to move water up to the second layer or if I just need a stronger pump overall. Might try my second pump this upcoming week to see if it works. If not, it might be worth looking into purchasing another pump.
