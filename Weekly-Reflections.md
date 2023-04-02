@@ -71,3 +71,13 @@
 **Skills acquired/lessons learned:** The threat is evolving, and I have not done enough to secure the system.
 
 **Thoughts/ideas:** _Same as previous week's reflection._ I'm wondering if I should get another pump to move water up to the second layer or if I just need a stronger pump overall. Might try my second pump this upcoming week to see if it works. If not, it might be worth looking into purchasing another pump.
+
+### Week Ten:
+**Summary:** The netting was fit to the system more, but I am unsure as to whether it is tight enough for Soot to not get into. The plants were put into the system. 
+
+**Issues:** Unsure as to whether I have gotten the funding or not. Will find out closer to April 7th. Need to find someone to take over the project. 
+
+**Skills acquired/lessons learned:** N/A
+
+**Thoughts/ideas:** _Same as previous week's reflection._ I'm wondering if I should get another pump to move water up to the second layer or if I just need a stronger pump overall. 
+
