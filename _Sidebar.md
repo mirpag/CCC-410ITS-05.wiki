@@ -20,6 +20,7 @@
 *   [Sprint 1](https://github.com/mirpag/CCC-410ITS-05/wiki/Spring-Sprint-1)
 *   [Sprint 2](https://github.com/mirpag/CCC-410ITS-05/wiki/Spring-Sprint-2)
 *   [Sprint 3](https://github.com/mirpag/CCC-410ITS-05/wiki/Spring-Sprint-3)
+*   [Sprint 4](https://github.com/mirpag/CCC-410ITS-05/wiki/Spring-Sprint-4)
 *   [Weekly Reflections](https://github.com/mirpag/CCC-410ITS-05/wiki/Weekly-Reflections)
 
 </details>
