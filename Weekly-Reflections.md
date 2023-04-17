@@ -81,7 +81,7 @@
 
 **Thoughts/ideas:** _Same as previous week's reflection._ I'm wondering if I should get another pump to move water up to the second layer or if I just need a stronger pump overall. 
 
-### Week Twelve:
+### Week Eleven:
 **Summary:** The fitted netting did help keep Soot away from the system. But, the system decided to leak, so the bok choy is now dead. Got the Green Revolving Fund funding. 
 
 **Issues:** No plants for capstone symposium.
