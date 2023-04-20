@@ -89,3 +89,12 @@
 **Skills acquired/lessons learned:** N/A
 
 **Thoughts/ideas:** _Same as previous week's reflection._ I'm wondering if I should get another pump to move water up to the second layer or if I just need a stronger pump overall. Need to email the GRF folks about already purchased items. 
+
+### Week Twelve:
+**Summary:** Printed showcase poster. Emailed Susannah about poster stands. Check in meeting. Spoke with LC folks about moving system. Began cleaning/taking apart system components.
+
+**Issues:** N/A
+
+**Skills acquired/lessons learned:** N/A
+
+**Thoughts/ideas:** N/A
