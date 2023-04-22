@@ -98,3 +98,12 @@
 **Skills acquired/lessons learned:** N/A
 
 **Thoughts/ideas:** N/A
+
+### Week Thirteen:
+**Summary:** Capstone showcase! Taking apart the system & moving it to the LC when done. Emailed Holly about the GRF.
+
+**Issues:** N/A
+
+**Skills acquired/lessons learned:** N/A
+
+**Thoughts/ideas:** N/A
